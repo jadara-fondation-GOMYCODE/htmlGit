@@ -6,15 +6,16 @@ nav {
     background-color: black;
     height: 36px;
     ul{
-
+        text-align: center;
         li {
+            background-color: rgb(238, 215, 2);
             display: inline-block;
             border: solid 1px rgb(240, 139, 139);
             width: 10vw;
             text-align: center;
             font-size: larger;
             font-family: 'Times New Roman';
-            color: aliceblue;
+            color: rgb(0, 0, 0);
         }
     }
 }
