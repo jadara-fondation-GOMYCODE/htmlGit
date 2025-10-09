@@ -3,19 +3,21 @@
     padding: 0;
 }
 nav {
-    background-color: black;
+    background-color: rgb(226, 226, 226);
     height: 36px;
     ul{
         text-align: center;
         li {
-            background-color: rgb(238, 215, 2);
+            padding: 6px 0;
+            margin:0 10px ;
+            background-color: rgba(238, 214, 2, 0.922);
             display: inline-block;
-            border: solid 1px rgb(240, 139, 139);
+            border: solid 1px rgba(230, 198, 198, 0.647);
             width: 10vw;
             text-align: center;
             font-size: larger;
             font-family: 'Times New Roman';
-            color: rgb(0, 0, 0);
+            color: rgb(47, 46, 46);
         }
     }
 }
