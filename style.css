@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav {
+    background-color: black;
+    height: 36px;
+    ul{
+
+        li {
+            display: inline-block;
+            border: solid 1px rgb(240, 139, 139);
+            width: 10vw;
+            text-align: center;
+            font-size: larger;
+            font-family: 'Times New Roman';
+            color: aliceblue;
+        }
+    }
+}
