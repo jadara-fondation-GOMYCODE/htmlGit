@@ -1,0 +1,21 @@
+body {
+  background-image: url('breaking\ news.avif');
+  background-repeat: no-repeat;
+background-size: cover;
+color: aliceblue;  
+}
+main{margin-top: 400px;
+  margin-bottom: 400px;
+  margin-left: 100px;
+}
+nav1{margin-right: 100px;
+ }
+nav2{margin-right: 100px; }
+nav4{margin-right:100 ;}
+nav3 {margin-right: 100px; 
+         }
+p{ 
+text-align: center;
+font-size: 30px;
+ }
+
