@@ -1,0 +1,28 @@
+p{
+      font-size: 18px;
+      font-family: "Times New Roman", Times, serif;
+}
+h1{
+    color:rgb(202, 36, 6); text-align: center;
+}
+
+h2{
+    color:rgb(179, 58, 141);
+}
+
+.envoyer{
+    border: 1px solid black;
+    }
+      
+.envoyer h4 {
+  margin: 0; 
+}
+
+.envoyer input {
+  padding: 5px 10px;
+}
+
+.envoyer button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
